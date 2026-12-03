@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/getsentry/sentry-go v0.50.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
